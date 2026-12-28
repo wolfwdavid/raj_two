@@ -30,7 +30,7 @@
 <section class="band facility" id="facility">
 	<div class="facility-text">
 		<h2>Nut-Free Facility</h2>
-		<p>Browse snacks made in facilities that do not process peanuts or tree nuts.</p>
+		<p>Demo filter: browse sample snacks tagged as made in a nut-free facility. The tags are sample data, not real allergen information.</p>
 		<a class="facility-link" href="{base}/search?q=facility">Browse facility-safe snacks →</a>
 	</div>
 	<div class="facility-art" aria-hidden="true">

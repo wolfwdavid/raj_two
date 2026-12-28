@@ -10,12 +10,13 @@
 		<h3>{product.name}</h3>
 		<p class="brand">{product.brand}</p>
 		<p class="blurb">{product.blurb}</p>
+		<p class="brand">Sample product — not real allergen information.</p>
 		<div class="meta">
 			<span class="price">${product.price.toFixed(2)}</span>
 			{#if product.nutFreeFacility}
-				<span class="badge facility">Nut-free facility</span>
+				<span class="badge facility">Sample: nut-free facility</span>
 			{:else}
-				<span class="badge line">Peanut-free line</span>
+				<span class="badge line">Sample: peanut-free line</span>
 			{/if}
 		</div>
 	</div>

@@ -30,6 +30,8 @@ export const categories: Category[] = [
 categories[1].emoji = '🌾';
 categories[6].emoji = '🍇';
 
+// Sample data for the demo: these brands, products, prices and allergen/facility
+// details are invented and describe no real product.
 export const products: Product[] = [
 	// Cookies
 	{ id: 'ck1', name: 'Chocolate Chip Minis', brand: 'Sunny Crumb', category: 'cookies', emoji: '🍪', price: 4.99, nutFreeFacility: true, blurb: 'Bite-size classics baked in a dedicated nut-free bakery.' },
@@ -93,7 +95,7 @@ export const guides: Guide[] = [
 		teaser: 'Our favorite school-safe cookies that kids actually ask for again.',
 		body: [
 			'Finding cookies that are both safe and genuinely loved by kids is harder than it should be. Labels change, facilities change, and "may contain" warnings hide in the fine print.',
-			'Our rule of thumb: start with brands that bake in dedicated nut-free facilities, then taste-test with your toughest critic. Sunny Crumb\'s Chocolate Chip Minis and Little Lunchbox\'s Vanilla Bear Snaps top our list this year.',
+			'Our rule of thumb: start with brands that bake in dedicated nut-free facilities, then taste-test with your toughest critic. In this demo\'s sample catalogue, the placeholder picks are Sunny Crumb\'s Chocolate Chip Minis and Little Lunchbox\'s Vanilla Bear Snaps.',
 			'Always re-check the label on every purchase — manufacturers update lines and facilities without fanfare.'
 		]
 	},
@@ -105,7 +107,7 @@ export const guides: Guide[] = [
 		body: [
 			'Step one: read the ingredients list for peanuts, tree nuts, and nut oils — including less obvious names like "arachis oil" (peanut oil).',
 			'Step two: look for the allergen statement. "Made in a facility that also processes tree nuts" means cross-contact is possible even when no nut is an ingredient.',
-			'Step three: when in doubt, choose products labeled "made in a dedicated nut-free facility" — that filter is built into every category page on this site.'
+			'Step three: when in doubt, choose products labeled "made in a dedicated nut-free facility" — the category pages on this demo show how such a filter could work, using sample data.'
 		]
 	},
 	{

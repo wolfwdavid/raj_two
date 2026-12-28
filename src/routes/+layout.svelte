@@ -11,6 +11,11 @@
 
 <a class="skip" href="#main">Skip to content</a>
 
+<p class="demo-notice" role="note">
+	<strong>Demo site with sample data.</strong> The products, brands, prices and allergen
+	information shown here are not real. Do not rely on this site for allergy decisions.
+</p>
+
 <header class="site-header">
 	<a class="logo" href="{base}/">
 		<span class="logo-mark">🛡️</span>
@@ -28,10 +33,10 @@
 </main>
 
 <footer class="site-footer">
-	<p><strong>Safe Snacks</strong> — nut-free snacks you can trust.</p>
+	<p><strong>Safe Snacks</strong> — a demo storefront with sample data.</p>
 	<p class="fine">
-		Always verify ingredient labels and allergen statements before purchasing. Product
-		information shown here is illustrative.
+		The products, brands, prices and allergen information on this site are invented sample
+		data. Always verify real ingredient labels and allergen statements before purchasing.
 	</p>
 </footer>
 
@@ -65,6 +70,16 @@
 		padding: 0.5rem 1rem;
 		border-radius: 8px;
 		z-index: 10;
+	}
+
+	.demo-notice {
+		margin: 0;
+		padding: 0.6rem clamp(1rem, 5vw, 3rem);
+		background: #fff4d6;
+		border-bottom: 1px solid #e6c36a;
+		color: #4a3200;
+		font-size: 0.88rem;
+		line-height: 1.4;
 	}
 
 	.site-header {
